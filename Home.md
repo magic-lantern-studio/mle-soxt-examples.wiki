@@ -3,4 +3,4 @@ Welcome to the coin3d-soxt-examples wiki!
 This project contains examples for using the SoXt toolkit for the Coin3D library. It depends on the following Open Source components:
 
 * [Coin3D Open Inventor Library](https://sourceforge.net/projects/coin3d/)
-* [SoWin Coin3D X11 Toolkit](https://sourceforge.net/projects/coin3d-soxt/)
+* [SoXt Coin3D X11 Toolkit](https://sourceforge.net/projects/coin3d-soxt/)
